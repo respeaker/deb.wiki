@@ -1,0 +1,9 @@
+The repository uses reprepro to manage packages.
+
+```
+sudo apt-get install reprepro
+git clone https://github.com/respeaker/deb.git
+reprepro -b deb/ includedeb stretch {new-package.deb}
+```
+
+See more at https://www.digitalocean.com/community/tutorials/how-to-use-reprepro-for-a-secure-package-repository-on-ubuntu-14-04
