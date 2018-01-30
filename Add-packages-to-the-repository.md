@@ -1,3 +1,12 @@
+
+### Import signing key and public key
+
+```
+gpg --import public.key signing.key
+```
+
+### Use reprepro to manage packages 
+
 The repository uses reprepro to manage packages.
 
 ```
